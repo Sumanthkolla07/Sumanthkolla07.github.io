@@ -1,717 +1,261 @@
-﻿<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-
 <head>
-        <title>Sumanth Kolla - Portfolio </title>
-        <!-- Required meta tags -->
-        <meta property='og:title' content='Sumanth Kolla'/>
-        <meta property='og:image' content='https://github.com/Sumanthkolla07/Sumanthkolla07.github.io/raw/main/assets/images/profile1.JPG'/>
-        <meta property='og:description' content='Sumanth Kolla Portfolio Webiste'/>
-        <meta property='og:url' content='https://sumanthkolla07.github.io/'/>
-        <meta charset="utf-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <meta name="description" content="Sumanth Kolla Portfolio." />
-        <meta name="keywords" content="creative, cv, designer,  online cv, online resume, powerful portfolio, professional, professional resume, responsive, resume, vcard " />
-        <meta name="developer" content="Sumanth Kolla">
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sumanth Kolla | Senior Software Engineer</title>
+  <meta name="description" content="Sumanth Kolla is a senior full-stack software engineer in San Jose, CA, building Java and Spring Boot microservices, event-driven backends, React apps and LLM integrations.">
+  <meta property="og:title" content="Sumanth Kolla | Senior Software Engineer">
+  <meta property="og:description" content="Senior full-stack engineer: Java, Spring Boot, Kafka, React, LLM integrations, MCP and AI agent tools.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sumanthkolla07.github.io/">
+  <meta property="og:image" content="https://sumanthkolla07.github.io/assets/profile.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
 
-        <!-- FAV AND ICONS   -->
-        <link rel="shortcut icon" href="assets/images/browser.png">
-        <link rel="shortcut icon" href="assets/images/browser.png">
-        <link rel="shortcut icon" sizes="72x72" href="assets/images/browser.png">
-        <link rel="shortcut icon" sizes="114x114" href="assets/images/browser.png">
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="Home">SK</a>
+      <nav aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="theme" id="theme" type="button" aria-label="Toggle light and dark theme">
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+      </button>
+    </div>
+  </header>
 
-        <!-- Google Font-->
-        <link href="http://fonts.googleapis.com/css?family=Roboto" rel="stylesheet">
-        <!-- Font Awesome -->
-        <link rel="stylesheet" href="assets/icons/font-awesome-4.7.0/css/font-awesome.min.css">
-        <!-- Bootstrap CSS -->
-        <link rel="stylesheet" href="assets/plugins/css/bootstrap.min.css">
-        <!-- Animate CSS-->
-        <link rel="stylesheet" href="assets/plugins/css/animate.css">
-        <!-- Owl Carousel CSS-->
-        <link rel="stylesheet" href="assets/plugins/css/owl.css">
-        <!-- Fancybox-->
-        <link rel="stylesheet" href="assets/plugins/css/jquery.fancybox.min.css">
-
-        <!-- Custom CSS-->
-        <link rel="stylesheet" href="assets/css/styles.css">
-        <link rel="stylesheet" href="assets/css/responsive.css">
-
-        <!-- Colors -->
-        <link rel="alternate stylesheet" href="assets/css/colors/blue.css" title="blue">
-        <link rel="stylesheet" href="assets/css/colors/defauld.css" title="defauld">
-        <link rel="alternate stylesheet" href="assets/css/colors/green.css" title="green">
-        <link rel="alternate stylesheet" href="assets/css/colors/blue-munsell.css" title="blue-munsell">
-        <link rel="alternate stylesheet" href="assets/css/colors/orange.css" title="orange">
-        <link rel="alternate stylesheet" href="assets/css/colors/purple.css" title="purple">
-        <link rel="alternate stylesheet" href="assets/css/colors/slate.css" title="slate">
-        <link rel="alternate stylesheet" href="assets/css/colors/yellow.css" title="yellow">
-
-    </head>
-    <body class="white-vertion black-bg">
-
-        <!-- Start Loader -->
-        <div class="section-loader">
-            <div class="loader">
-                <div></div>
-                <div></div>
-            </div>
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="wrap hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">Senior Software Engineer · San Jose, CA</p>
+          <h1>Sumanth Kolla</h1>
+          <p class="lede">
+            I build web applications, Java and Spring Boot microservices, and event-driven backends,
+            and for the last two years I've been putting LLM features into production: an AI note-generation
+            platform, an MCP server and tools for AI agents.
+          </p>
+          <div class="cta">
+            <a class="btn primary" href="https://www.linkedin.com/in/sumanth-kolla/" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V21h-4z"/></svg>
+              LinkedIn
+            </a>
+            <a class="btn" href="mailto:sumanthkolla0812@gmail.com" data-contact="email">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 5.5 12 12l8.5-6.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+              Email
+            </a>
+            <a class="btn" href="https://github.com/Sumanthkolla07" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.4 11.4 0 0 1 6 0C17.6 4.6 18.6 5 18.6 5c.6 1.7.2 2.9.1 3.2.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>
+              GitHub
+            </a>
+          </div>
+          <ul class="stats" aria-label="Highlights">
+            <li><strong>6+</strong><span>years building software</span></li>
+            <li><strong>~2,000</strong><span>AI-generated clinical notes a week on a platform I architected</span></li>
+            <li><strong>5</strong><span>EHR platforms integrated, including Epic and Oracle Health</span></li>
+          </ul>
         </div>
-        <!-- End Loader -->
+        <figure class="portrait">
+          <img src="assets/profile.jpg" alt="Portrait of Sumanth Kolla" width="480" height="480">
+        </figure>
+      </div>
+    </section>
 
-        <!--
-        ===================
-           NAVIGATION
-        ===================
-        -->
-        <header class="black-bg mh-header mh-fixed-nav nav-scroll mh-xs-mobile-nav" id="mh-header">
-            <div class="overlay"></div>
-            <div class="container">
-                <div class="row">
-                    <nav class="navbar navbar-expand-lg mh-nav nav-btn">
-                        <a href="index.html" rel="home" class="navbar-title" style="font-size: 18px;font-weight: bold;letter-spacing: 5px;">SUMANTH</a>
-                        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-                            <span class="navbar-toggler-icon icon"></span>
-                        </button>
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="wrap narrow">
+        <h2><span>01</span> About</h2>
+        <p>
+          I'm a senior full-stack engineer with six years of experience, most recently four and a half years at
+          Zoom on the healthcare integrations and AI team. I work across the stack in Java, Spring Boot, Kafka,
+          Redis and React, and over the past two years I've focused on LLM integration, MCP and AI agent tooling.
+        </p>
+        <p>
+          At Zoom I architected the AI clinical note-generation platform end to end. Audio is captured live over
+          WebSockets and passed through an event-driven pipeline to an LLM service run by a partner team, and the
+          platform now produces about 2,000 notes a week. Around it I built an MCP server, public APIs and an LLM
+          assistant for note templates. Before that I built EHR integrations with Epic, Oracle Health, athenahealth,
+          Veradigm and ELLKAY, and spent a lot of time making them fast and hard to break.
+        </p>
+        <p>
+          For two years I was my team's security reviewer, and I mentored two engineers. A lot of my projects
+          started as a vague customer request, and I like the part where you work out with customers and Product
+          what they actually need, write the design, build the prototype and take it to production.
+        </p>
+        <p class="muted">Based in San Jose, CA and open to relocation.</p>
+      </div>
+    </section>
 
-                        <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                            <ul class="navbar-nav ml-auto" >
-                                <li class="nav-item active">
-                                    <a class="nav-link" href="#mh-home">HOME</a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="#mh-about">ABOUT</a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="#mh-projects">PROJECTS</a>
-                                </li>
-                                <li class="nav-item">
-                                   <a class="nav-link" href="#mh-skills">SKILLS</a>
-                                </li>
-                                <li class="nav-item">
-                                   <a class="nav-link" href="#mh-experience">EXPERIENCES</a>
-                                </li>
-                                <li class="nav-item">
-                                   <a class="nav-link" href="#mh-contact">CONTACT</a>
-                                </li>
-                            </ul>
-                        </div>
-                    </nav>
-                </div>
-            </div>
-        </header>
-
-        <!--
-        ===================
-           Home
-        ===================
-        -->
-        <section class="mh-home image-bg home-2-img" id="mh-home">
-            <div class="img-foverlay img-color-overlay">
-                <div class="container">
-                    <div class="row section-separator xs-column-reverse vertical-middle-content home-padding">
-                        <div class="col-sm-6">
-                            <div class="mh-header-info">
-                                <div class="mh-promo wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.1s">
-                                    <span>Hello I'm</span>
-                                </div>
-
-                                <h2 class="wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.2s">SUMANTH KOLLA</h2>
-                                <h5 class="wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.3s">Computer Science Masters Student at Texas Tech University</h5>
-                                <h5 class="wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.3s">Graduate Assistant at Texas Tech University System</h5>
-                                <h6 class="wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.3s">Full Stack Developer</h6>
-                                <h5 class="wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.3s">Actively seeking Full-time position</h5>
-                                <ul>
-                                    <li class="wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.4s"><i class="fa fa-envelope"></i><a href="mailto:skolla@ttu.edu">skolla@ttu.edu</a></li>
-                                    <li class="wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.5s"><i class="fa fa-phone"></i><a href="callto:+17046491848">+1 7046491848</a></li>
-                                    <li class="wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.6s"><i class="fa fa-map-marker"></i><address>Lubbock, Texas</address></li>
-                                </ul>
-
-                                <ul class="social-icon wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.7s">
-                                    <li><a href="mailto:skolla@ttu.edu" target="_blank"><i class="fa fa-envelope-o"></i></a></li>
-                                    <li><a href="https://github.com/Sumanthkolla07" target="_blank"><i class="fa fa-github"></i></a></li>
-                                    <li><a href="https://www.linkedin.com/in/sumanth-kolla" target="_blank"><i class="fa fa-linkedin-square"></i></a></li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div class="col-sm-6">
-                            <div class="hero-img wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.6s">
-                                <div class="img-border">
-                                    <img src="assets/images/profile4_1.jpg" alt=""  class="img-fluid" style="filter: brightness(1.3);">
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!--
-        ===================
-           ABOUT
-        ===================
-        -->
-        <section class="mh-about image-bg about-2-img" id="mh-about">
-            <div class="container">
-                <br><br>
-                <div class="row section-separator">
-                    <div class="col-sm-12 col-md-6">
-                        <div class="mh-about-img shadow-2 wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.4s">
-                            <img src="assets/images/ab-img.png" alt="" class="img-fluid">
-                        </div>
-                    </div>
-                    <div class="col-sm-12 col-md-6">
-                        <div class="mh-about-inner">
-                            <h2 class="wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.1s">About Me</h2>
-                            <p class="wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.2s">Hello, I'm Sumanth, Computer Science Masters student at Texas Tech University with 3+ years of work experience as Full Stack Developer. Skilled in building enterprise-based applications using Java, C#, Restful API services, Microservices, and Spring Framework. Web development with frameworks like Angular, .NET. Well-versed with Database concepts and have worked with Relational Databases like Oracle, MySQL. Strong knowledge of Agile Methodologies and proficient in data structures and algorithms.<br> My other skills are:</p>
-                            <div class="mh-about-tag wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.3s">
-                                <ul>
-                                    <li><span>Java</span></li>
-                                    <li><span>HTML</span></li>
-                                    <li><span>CSS</span></li>
-                                    <li><span>Javascript</span></li>
-                                    
-                                    <li><span>Angular</span></li>
-                                    <!-- <li><span>Wordpress</span></li> -->
-                                    <!-- <li><span>PHP</span></li> -->
-                                    <li><span>C#</span></li>
-                                    <li><span>Spring</span></li>
-                                    <li><span>.Net</span></li>
-                                    <li><span>SQL</span></li>
-                                    <!-- <li><span>Django</span></li> -->
-                                </ul>
-                            </div>
-                            <a href="assets/resume/SumanthKolla_Resume_FT.pdf" target="_blank" class="btn btn-fill wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.4s" download>Downlaod Resume <i class="fa fa-download"></i></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-   <!--     ===================
-           SERVICE
-        ===================-->
-        <section class="mh-service">
-            <div class="container">
-                <div class="row section-separator">
-                    <div class="col-sm-12 text-center section-title wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.2s">
-                        <h2>My Experience</h2>
-                    </div>
-                    <div class="col-sm-4">
-                        <div class="mh-service-item shadow-1 dark-bg wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.3s">
-                            <i class="fa fa-bullseye purple-color"></i>
-                            <h3>Backend Development</h3>
-                        </div>
-                    </div>
-                    <div class="col-sm-4">
-                        <div class="mh-service-item shadow-1 dark-bg wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.5s">
-                            <i class="fa fa-code iron-color"></i>
-                            <h3>Front-End Development</h3>
-                        </div>
-                    </div>
-                    <div class="col-sm-4">
-                        <div class="mh-service-item shadow-1 dark-bg wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.7s">
-                            <i class="fa fa-object-ungroup sky-color"></i>
-                            <h3>Automation Testing</h3>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!--
-        ===================
-          FEATURE PROJECTS
-        ===================
-        -->
-        <section id="mh-projects" class="mh-featured-project image-bg featured-img-one">
-            <div class="img-color-overlay">
-                <div class="container">
-                    <div class="row section-separator">
-                        <div class="section-title col-sm-12">
-                            <br>
-                            <h3>Featured Projects</h3>
-                        </div>
-                        <div class="col-sm-12">
-                            <div class="mh-single-project-slide-by-side row">
-                                <!-- Project Items -->
-                                <div class="col-sm-12 mh-featured-item">
-                                    <div class="row">
-                                        <div class="col-sm-7">
-                                            <div class="mh-featured-project-img shadow-2 wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.2s">
-                                                <img src="assets/images/car-damage-detection.jfif" alt="" width="250" height="350">
-                                            </div>
-                                        </div>
-                                        <div class="col-sm-5">
-                                            <div class="mh-featured-project-content">
-                                                <h2 class="wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.5s">Car Damage Detection using Google Cloud Vision API</h2>
-                                                <span class="wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.6s">Design & Development</span>
-                                                <p class="wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.7s">Trained a Google Cloud Vision model which detects car damage in accident including
-                                                    components and created API on top of it. Built a web application which uses the above exposed API and estimates percentage of car component damaged.</p>
-                                                <p class="wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.7s">Technologies used: Java, Spring boot, HTML, JavaScript, Google Cloud Platform</p>
-                                                <!-- <a href="" class="btn btn-fill wow fadeInUp"
-                                                   data-wow-duration="0.8s" data-wow-delay="0.7s" target="_blank">View Details</a> -->
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- Project Items -->
-                                <div class="col-sm-12 mh-featured-item">
-                                    <div class="row">
-                                        <div class="col-sm-7">
-                                            <div class="mh-featured-project-img shadow-2 wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.2s">
-                                                <img src="assets/images/mahotsav1.jpg" alt="" width="250" height="350">
-                                            </div>
-                                        </div>
-                                        <div class="col-sm-5">
-                                            <div class="mh-featured-project-content">
-                                                <h2 class="wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.5s">“Mahotsav” Technical Fest Website</h2>
-                                                <span class="wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.6s">Design & Development</span>
-                                                <p class="wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.7s">
-                                                    Developed a website for “Mahostav” – the annual technical symposium of my under-graduation university using technologies like HTML, CSS, JavaScript, Bootstrap, SQL and Google cloud platform. Implemented the functionality to process and track the online and UPI payments, event registrations and
-                                                    configured the role-based student, professor and admin accounts and their privileges.
-                                                </p>
-                                                <p class="wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.7s">Technologies used: HTML, Bootstrap CSS, JavaScript, MySQL, Google Cloud Platform</p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- Project Items -->
-                                <div class="col-sm-12 mh-featured-item">
-                                    <div class="row">
-                                        <div class="col-sm-7">
-                                            <div class="mh-featured-project-img shadow-2 wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.2s">
-                                                <img src="assets/images/shopkeeper.jpg" alt="" width="250" height="350">
-                                            </div>
-                                        </div>
-                                        <div class="col-sm-5">
-                                            <div class="mh-featured-project-content">
-                                                <h2 class="wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.5s">E-Commerce Website</h2>
-                                                <span class="wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.6s">Design & Development</span>
-                                                <p class="wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.7s">Full Stack Web Application for online shopping website where the user can purchase goods online, add products to cart, make online payments, accepting payments at cash on delivery and receiving deal alerts. We also displayed the recommended products to the users based on the cookie information.</p>
-                                                <p class="wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.7s">Technologies used: HTML, Bootstrap CSS, JavaScript, MySQL</p>
-                                                <!-- <a href="" class="btn btn-fill wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.7s" target="_blank">View Details</a> -->
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <!-- Project Items -->
-                                <div class="col-sm-12 mh-featured-item">
-                                    <div class="row">
-                                        <div class="col-sm-7">
-                                            <div class="mh-featured-project-img shadow-2 wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.2s">
-                                                <img src="assets/images/SmartHealth2.jpeg" alt="" width="200" height="300">
-                                            </div>
-                                        </div>
-                                        <div class="col-sm-5">
-                                            <div class="mh-featured-project-content">
-                                                <h2 class="wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.5s">Smart Health Care Monitoring System</h2>
-                                                <span class="wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.6s">Design & Development</span>
-                                                <p class="wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.7s">Developed an Arduino based IoT health care monitoring system to capture the blood pressure, heart rate, temperature of a person using the different bio sensors. The results are recorded using Arduino and displayed to the doctors on android app. It is also recommends medicines if any emergency occurred using the symbolic A.I</p>
-                                                <p class="wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.7s">Technologies used: Arduino, Android, MySQL</p>
-                                                <!-- <a href="" class="btn btn-fill wow fadeInUp"
-                                                   data-wow-duration="0.8s" data-wow-delay="0.7s" target="_blank">View Details</a> -->
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <!-- Project Items -->
-                                <!-- <div class="col-sm-12 mh-featured-item">
-                                    <div class="row">
-                                        <div class="col-sm-7">
-                                            <div class="mh-featured-project-img shadow-2 wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.2s">
-                                                <img src="assets/images/p-2.png" alt="" class="img-fluid">
-                                            </div>
-                                        </div>
-                                        <div class="col-sm-5">
-                                            <div class="mh-featured-project-content">
-                                                <h2 class="wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.5s">Forum Application Using Laravel</h2>
-                                                <span class="wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.6s">Design & Development</span>
-                                                <p class="wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.7s">Forum web application using Laravel framework which houses large communities of internet users that gather and participate
-                                                    in discussions based around a common interest, theme or profession.</p>
-                                                <p class="wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.7s">Technologies used: HTML, JavaScript, PHP, Laravel, MySQL</p>
-                                                <a href="" class="btn btn-fill wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.7s" target="_blank">View Details</a>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div> -->
-                            </div>
-                        </div>
-                    </div> <!-- End: .row -->
-                </div>
-            </div>
-        </section>
-
-        <!--
-        ===================
-           SKILLS
-        ===================
-        -->
-        <section class="mh-skills" id="mh-skills">
-            <div class="home-v-img">
-                <div class="container">
-                    <div class="row section-separator">
-                        <div class="section-title text-center col-sm-12">
-                            <!--<h2>Skills</h2>-->
-                            <br><br>
-                        </div>
-                        <div class="col-sm-12 col-md-6">
-                            <div class="mh-skills-inner">
-                                <div class="mh-professional-skill wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.3s">
-                                    <h3>Programming Skills</h3>
-                                    <div class="each-skills">
-                                        <div class="candidatos">
-                                            <div class="parcial">
-                                                <div class="info">
-                                                    <div class="nome">Java</div>
-                                                    <div class="percentagem-num">70%</div>
-                                                </div>
-                                                <div class="progressBar">
-                                                    <div class="percentagem" style="width: 70%;"></div>
-                                                </div>
-                                            </div>
-                                        </div>
-
-                                        <!-- <div class="candidatos">
-        <div class="parcial">
-            <div class="info">
-                <div class="nome">Angular</div>
-                <div class="percentagem-num">60%</div>
-            </div>
-            <div class="progressBar">
-                <div class="percentagem" style="width: 60%;"></div>
-            </div>
+    <!-- Selected work -->
+    <section id="work" class="section alt">
+      <div class="wrap">
+        <h2><span>02</span> Selected work</h2>
+        <div class="cards">
+          <article class="card">
+            <p class="tag">AI · Architecture</p>
+            <h3>AI clinical note-generation platform</h3>
+            <p>Architected the platform end to end: live audio capture over WebSockets, an event-driven Kafka handoff and a two-stage LLM service. It replaced a third-party vendor with in-house models and now produces about 2,000 notes a week.</p>
+            <ul class="chips"><li>Java</li><li>Spring Boot</li><li>Kafka</li><li>WebSockets</li><li>DynamoDB</li><li>Redis</li></ul>
+          </article>
+          <article class="card">
+            <p class="tag">AI · MCP</p>
+            <h3>MCP server for clinical-notes data</h3>
+            <p>Built an MCP server that exposes notes data as tools inside Zoom's workflow-automation product, so customers can build their own AI automations such as form autofill and documentation-gap audits.</p>
+            <ul class="chips"><li>MCP</li><li>LLM tools</li><li>Public APIs</li></ul>
+          </article>
+          <article class="card">
+            <p class="tag">AI agents</p>
+            <h3>Epic connector for an AI virtual agent</h3>
+            <p>Prototyped and shipped a reusable connector that turns Epic workflows (identity verification, scheduling, payments, refills) into agent tools, then prompt-engineered the skills that let patients self-serve common call-center requests.</p>
+            <ul class="chips"><li>Agent tools</li><li>Prompt engineering</li><li>OAuth 2.0</li><li>FHIR</li></ul>
+          </article>
+          <article class="card">
+            <p class="tag">Event-driven</p>
+            <h3>HL7 admission pipeline</h3>
+            <p>Built a pipeline that ingests hospital admission events, deduplicates and acknowledges them right away, then processes them in order through Kafka to create care-team chat channels automatically.</p>
+            <ul class="chips"><li>Kafka</li><li>HL7</li><li>Spring Boot</li></ul>
+          </article>
+          <article class="card">
+            <p class="tag">Frontend</p>
+            <h3>Browser extension and React portal</h3>
+            <p>Shipped a Manifest V3 Chrome and Edge extension that fills AI-generated notes into a third-party EHR in one click and stores no patient data in the browser, plus the React notes portal and side panel.</p>
+            <ul class="chips"><li>React</li><li>Manifest V3</li><li>Chrome and Edge</li></ul>
+          </article>
+          <article class="card">
+            <p class="tag">Reliability · Performance</p>
+            <h3>Faster, sturdier integrations</h3>
+            <p>Cut video-visit launch time from 4–5s to 1–2s, reduced customers' API usage by 60% with Redis caching, and added a per-tenant circuit breaker so one failing hospital can't block visits for everyone else.</p>
+            <ul class="chips"><li>Redis</li><li>Concurrency</li><li>Circuit breaking</li><li>Grafana</li></ul>
+          </article>
         </div>
-    </div> -->
-                                        <div class="candidatos">
-                                            <div class="parcial">
-                                                <div class="info">
-                                                    <div class="nome">JavaScript</div>
-                                                    <div class="percentagem-num">70%</div>
-                                                </div>
-                                                <div class="progressBar">
-                                                    <div class="percentagem" style="width: 70%;"></div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <!-- <div class="candidatos">
-        <div class="parcial">
-            <div class="info">
-                <div class="nome">PHP</div>
-                <div class="percentagem-num">70%</div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section">
+      <div class="wrap narrow">
+        <h2><span>03</span> Experience</h2>
+        <ol class="timeline">
+          <li>
+            <div class="when">Dec 2024 – Present</div>
+            <div class="what">
+              <h3>Senior Software Engineer, Healthcare AI Integrations <span class="at">· Zoom</span></h3>
+              <ul>
+                <li>Architected the AI clinical note-generation platform end to end with Java, Spring Boot, WebSockets, Kafka, Redis and DynamoDB.</li>
+                <li>Built an MCP server, public APIs and an LLM assistant that drafts and cleans up customer note templates.</li>
+                <li>Shipped an Epic connector that gives Zoom's AI virtual agent tools for scheduling, payments and refills.</li>
+                <li>Designed a pluggable adapter that streams real-time audio to each customer's chosen AI vendor over authenticated WebSockets.</li>
+                <li>Built LLM prototypes for pre-visit summaries, medication extraction and handoff notes that shaped the next roadmap.</li>
+                <li>Served as the team's security reviewer for two years and mentored two engineers.</li>
+              </ul>
             </div>
-            <div class="progressBar">
-                <div class="percentagem" style="width: 70%;"></div>
+          </li>
+          <li>
+            <div class="when">Jul 2022 – Dec 2024</div>
+            <div class="what">
+              <h3>Software Engineer, Healthcare Integrations <span class="at">· Zoom</span></h3>
+              <ul>
+                <li>Built and extended EHR integrations with Epic, Oracle Health, athenahealth, Veradigm and ELLKAY in Java, Spring Boot, MySQL and React.</li>
+                <li>Cut video-visit launch time from 4–5 seconds to 1–2 seconds and reduced customers' API usage by 60% with Redis caching.</li>
+                <li>Implemented a per-tenant sliding-window circuit breaker for outbound calls to customer-hosted endpoints.</li>
+                <li>Built a reusable React and Spring Boot provider portal used by every EHR integration.</li>
+                <li>Owned production health of a core integration service for three years with dashboards, alerts and autoscaling.</li>
+              </ul>
             </div>
+          </li>
+          <li>
+            <div class="when">Mar 2021 – Feb 2022</div>
+            <div class="what">
+              <h3>Graduate Assistant <span class="at">· Texas Tech University System</span></h3>
+              <ul>
+                <li>Built a full-stack C#, .NET and Angular application to manage student and business records for the Military and Veteran program.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <div class="when">Jul 2019 – Dec 2020</div>
+            <div class="what">
+              <h3>System Engineer <span class="at">· Tata Consultancy Services</span></h3>
+              <ul>
+                <li>Built Spring REST microservices and an Angular loan-management application with role-based access and automated tests.</li>
+                <li>Built an outage and maintenance tracker with automated reporting, which earned the Best Promising Fresher Award.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section alt">
+      <div class="wrap">
+        <h2><span>04</span> Skills</h2>
+        <div class="skills">
+          <div><h3>Languages</h3><ul class="chips"><li>Java</li><li>JavaScript</li><li>TypeScript</li><li>Python</li><li>SQL</li></ul></div>
+          <div><h3>Backend</h3><ul class="chips"><li>Spring Boot</li><li>Node.js</li><li>REST APIs</li><li>GraphQL</li><li>Microservices</li><li>Kafka</li><li>WebSockets</li><li>Event-driven architecture</li><li>Multithreading</li></ul></div>
+          <div><h3>Frontend</h3><ul class="chips"><li>React</li><li>Redux</li><li>Angular</li><li>Vue.js</li><li>Browser extensions</li></ul></div>
+          <div><h3>AI</h3><ul class="chips"><li>LLM integration</li><li>Prompt engineering</li><li>MCP servers</li><li>AI agent tools</li></ul></div>
+          <div><h3>Data and cloud</h3><ul class="chips"><li>MySQL</li><li>PostgreSQL</li><li>DynamoDB</li><li>Redis</li><li>AWS</li><li>Docker</li><li>Kubernetes</li></ul></div>
+          <div><h3>Tooling</h3><ul class="chips"><li>Git</li><li>Jenkins</li><li>CI/CD</li><li>Grafana</li><li>New Relic</li><li>Splunk</li></ul></div>
+          <div><h3>Security and healthcare</h3><ul class="chips"><li>OAuth 2.0</li><li>SMART on FHIR</li><li>FHIR</li><li>HL7</li><li>HIPAA</li><li>Epic</li></ul></div>
         </div>
-    </div> -->
-                                        <div class="candidatos">
-                                            <div class="parcial">
-                                                <div class="info">
-                                                    <div class="nome">SQL</div>
-                                                    <div class="percentagem-num">70%</div>
-                                                </div>
-                                                <div class="progressBar">
-                                                    <div class="percentagem" style="width: 70%;"></div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="candidatos">
-                                            <div class="parcial">
-                                                <div class="info">
-                                                    <div class="nome">Angular</div>
-                                                    <div class="percentagem-num">70%</div>
-                                                </div>
-                                                <div class="progressBar">
-                                                    <div class="percentagem" style="width: 70%;"></div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="candidatos">
-                                            <div class="parcial">
-                                                <div class="info">
-                                                    <div class="nome">C#</div>
-                                                    <div class="percentagem-num">70%</div>
-                                                </div>
-                                                <div class="progressBar">
-                                                    <div class="percentagem" style="width: 70%;"></div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                        <div class="candidatos">
-                                            <div class="parcial">
-                                                <div class="info">
-                                                    <div class="nome">.NET</div>
-                                                    <div class="percentagem-num">80%</div>
-                                                </div>
-                                                <div class="progressBar">
-                                                    <div class="percentagem" style="width: 80%;"></div>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-12 col-md-6">
-                            <div class="mh-professional-skills wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.5s">
-                                <h3>Professional Skills</h3>
-                                <ul class="mh-professional-progress">
-                                    <li>
-                                        <div class="mh-progress mh-progress-circle" data-progress="95"></div>
-                                        <div class="pr-skill-name">Communication</div>
-                                    </li>
-                                    <li>
-                                        <div class="mh-progress mh-progress-circle" data-progress="95"></div>
-                                        <div class="pr-skill-name">Team Work</div>
-                                    </li>
-                                    <li>
-                                        <div class="mh-progress mh-progress-circle" data-progress="90"></div>
-                                        <div class="pr-skill-name">Project Management</div>
-                                    </li>
-                                    <li>
-                                        <div class="mh-progress mh-progress-circle" data-progress="75"></div>
-                                        <div class="pr-skill-name">Creativity</div>
-                                    </li>
-                                    <li>
-                                        <div class="mh-progress mh-progress-circle" data-progress="95"></div>
-                                        <div class="pr-skill-name">Time Management</div>
-                                    </li>
-                                    <li>
-                                        <div class="mh-progress mh-progress-circle" data-progress="80"></div>
-                                        <div class="pr-skill-name">Learning Skills</div>
-                                    </li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+      </div>
+    </section>
 
-        <!--
-        ===================
-           EXPERIENCES
-        ===================
-        -->
-        <section class="mh-experince image-bg featured-img-one" id="mh-experience">
-            <div class="img-color-overlay">
-                <div class="container">
-                    <div class="row section-separator">
-                        <div class="col-sm-12 col-md-4">
-                            <div class="mh-education">
-                                <h3 class="wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.2s">Education</h3>
-                                <div class="mh-education-deatils">
-                                    <!-- Education Institutes-->
-                                    <div class="mh-education-item dark-bg wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.3s">
-                                        <h4>MS in Computer Science At <a href="#">Texas Tech University</a></h4>
-                                        <div class="mh-eduyear">2020-2022</div>
-                                        <p>Relevant Course work - Software Modeling and Design, Analysis of Algorithms, Logic for Computer Scientists, Computer Architecture, Intelligent Systems and Parallel Processing </p>
-                                    </div>
-                                    <!-- Education Institutes-->
-                                    <div class="mh-education-item dark-bg wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.5s">
-                                        <h4>Bachelor’s in Electronics and Communication Engineering At<a href="#">Jawaharlal Nehru Technological University</a></h4>
-                                        <div class="mh-eduyear">2015-2019</div>
-                                        <p>Relevant Course work – Data Structures, C-Programming, Computer Organization Architecture, Micro Processors and Micro Controllers, Object Oriented Programming
-                                            Using Java, Computer Networks, Digital System and Design, Switching Theory and Logic Design and VLSI Design</p>
-                                    </div>
-                                    <!-- Education Institutes-->
-                                    <!-- <div class="mh-education-item dark-bg wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.5s">
-                                        <h4>Certifications</h4>
-                                        <ul class="work-responsibility">
-                                            <li><i class="fa fa-circle"></i>&nbsp;&nbsp;AWS Certified Solutions Architect Associate (AWS-CSA)</li>
-                                        </ul>
-                                    </div> -->
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-sm-12 col-md-8">
-                            <div class="mh-work">
-                                 <h3>Work Experience</h3>
-                                <div class="mh-experience-deatils">
-                                    <!-- Education Institutes-->
-                                    <div class="mh-work-item dark-bg wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.4s">
-                                        <h4>Software Developer At <a href="#">Tata Consultancy Services</a></h4>
-                                        <div class="mh-eduyear">July 2019-December 2020</div>
-                                        <ul class="work-responsibility">
-                                            <li>
-                                                <i class="fa fa-circle"></i>Designed, developed, and maintained REST highly scalable, robust and fault-tolerant production grade microservices and applications using Java, Spring, Angular frameworks and deployed on AWS ECS and EC2.
-                                            </li>
-                                            <li><i class="fa fa-circle"></i>Created web application for Loan Management systems using angular for different user roles and built REST based API’s using spring framework and configured the different role-based services and API’s.</li>
-                                            <li>
-                                                <i class="fa fa-circle"></i>Enhanced the current system as part of transformation by breaking down monolithic application to microservices.                       </li>
-                                            <li>
-                                                <i class="fa fa-circle"></i>
-                                                Developed several automated batch jobs to receive and process data from upstream systems, send data to downstream systems and responses to the web application in under 3 minutes.
-                                            </li>
-                                            <li><i class="fa fa-circle"></i>Acted as the point of contact for all critical errors and reduced the time to fix the critical errors by 14%.</li>
-                                            <li><i class="fa fa-circle"></i>Worked extensively in Agile methodology (2weeks SCRUM)- Sprint planning, Risk Analysis, Sprint Demo</li>
-                                            <li>
-                                                <i class="fa fa-circle"></i>Received Best Promising Fresher Award for the design and develop of a web application which tracks the production server outages and maintenance timings and sent reports to the team regarding them.
-                                            </li>
-                                        </ul>
-                                    </div>
-                                    <!-- Education Institutes-->
-                                     <div class="mh-work-item dark-bg wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.4s">
-                                        <h4>Graduate Assistant At <a href="#">Texas Tech University System</a></h4>
-                                        <div class="mh-eduyear">March 2021-Present</div>
-                                        <ul class="work-responsibility">
-                                            <li><i class="fa fa-circle"></i>Full stack web application development of the Military & Veteran program application using C#, .NET and Angular framework to create, get and update student information and other business records to database.</li>
-                                            <li>
-                                                <i class="fa fa-circle"></i>Developed and implemented reusable Microservices/API’s to upload, view and download files.
-                                            </li>
-                                            <li><i class="fa fa-circle"></i>Designed the Oracle database, SQL statements and stored procedures using SQL to perform CRUD operations.</li>
-                                        </ul>
-                                    </div> 
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+    <!-- Education -->
+    <section id="education" class="section">
+      <div class="wrap narrow">
+        <h2><span>05</span> Education</h2>
+        <ul class="edu">
+          <li>
+            <h3>M.S. in Computer Science</h3>
+            <p>Texas Tech University, Lubbock, TX</p>
+          </li>
+          <li>
+            <h3>B.Tech in Electronics and Communication Engineering</h3>
+            <p>Vignan's LARA Institute of Technology and Science, India</p>
+          </li>
+        </ul>
+      </div>
+    </section>
 
-        <!--
-        ===================
-           FOOTER 3
-        ===================
-        -->
-        <footer id="mh-contact" class="mh-footer mh-footer-3">
-            <div class="container-fluid">
-                <div class="row section-separator">
-                    <div class="col-sm-12 section-title wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.2s">
-                        <br><br>
-                        <h3>Wanna Connect!!</h3>
-                    </div>
-                    <div class="map-image image-bg col-sm-12">
-                        <div class="container mt-30">
-                            <div class="row">
-                                <div class="col-sm-12 col-md-6 mh-footer-address">
-                                    <div class="col-sm-12 xs-no-padding">
-                                        <div class="mh-address-footer-item media dark-bg shadow-1 wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.4s">
-                                            <div class="each-icon">
-                                                <i class="fa fa-envelope-o"></i>
-                                            </div>
-                                            <div class="each-info media-body">
-                                                <h4>Email</h4>
-                                                <a href="mailto:skolla@ttu.edu">skolla@ttu.edu</a><br>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="col-sm-12 xs-no-padding">
-                                        <div class="mh-address-footer-item media dark-bg shadow-1 wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.6s">
-                                            <div class="each-icon">
-                                                <i class="fa fa-phone"></i>
-                                            </div>
-                                            <div class="each-info media-body">
-                                                <h4>Phone</h4>
-                                                <a href="callto:+17046491848">+1 7046491848</a><br>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="col-sm-12 xs-no-padding">
-                                        <div class="mh-address-footer-item dark-bg shadow-1 media wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.2s">
-                                            <div class="each-icon">
-                                                <i class="fa fa-location-arrow"></i>
-                                            </div>
-                                            <div class="each-info media-body">
-                                                <h4>Address</h4>
-                                                <address>
-                                                    Lubbock, Texas
-                                                </address>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="col-sm-12 col-md-6 wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.2s">
-                                    <form id="contactForm" class="single-form quate-form wow fadeInUp" data-toggle="validator">
-                                        <div id="msgSubmit" class="h3 text-center hidden"></div>
-                                        <div class="row">
-                                            <div class="col-sm-12">
-                                                <input name="name" class="contact-name form-control" id="name" type="text" placeholder="First Name" required>
-                                            </div>
+    <!-- Contact -->
+    <section id="contact" class="section alt">
+      <div class="wrap narrow center">
+        <h2><span>06</span> Get in touch</h2>
+        <p class="lede">
+          I'm looking for senior software engineering roles in backend, full-stack or AI platform work.
+          The fastest way to reach me is LinkedIn or email.
+        </p>
+        <div class="cta center">
+          <a class="btn primary" href="https://www.linkedin.com/in/sumanth-kolla/" target="_blank" rel="noopener">Message me on LinkedIn</a>
+          <a class="btn" href="mailto:sumanthkolla0812@gmail.com" data-contact="email">sumanthkolla0812@gmail.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
 
-                                            <div class="col-sm-12">
-                                                <input name="name" class="contact-email form-control" id="L_name" type="text" placeholder="Last Name" required>
-                                            </div>
+  <footer class="footer">
+    <div class="wrap">© <span id="year">2026</span> Sumanth Kolla</div>
+  </footer>
 
-                                            <div class="col-sm-12">
-                                                <input name="name" class="contact-subject form-control" id="email" type="email" placeholder="Your Email" required>
-                                            </div>
-
-                                            <div class="col-sm-12">
-                                                <textarea class="contact-message" id="message" rows="6" placeholder="Your Message" required></textarea>
-                                            </div>
-
-                                            <!-- Subject Button -->
-                                            <div class="btn-form col-sm-12">
-                                                <button type="submit" class="btn btn-fill btn-block" id="form-submit">Send Message</button>
-                                            </div>
-                                        </div>
-                                    </form>
-                                </div>
-                                <div class="col-sm-12 mh-copyright wow fadeInUp" data-wow-duration="0.8s" data-wow-delay="0.2s">
-                                    <div class="row">
-                                        <div class="col-sm-5">
-                                            <div class="text-left text-xs-center">
-
-                                            </div>
-                                        </div>
-                                        <div class="col-sm-6">
-                                            <ul class="social-icon">
-                                                <!-- <li><a href="https://www.facebook.com/sumanth.kolla.3" target="_blank"><i class="fa fa-2x fa-facebook"></i></a></li> -->
-                                                <li><a href="https://github.com/Sumanthkolla07" target="_blank"><i class="fa fa-2x fa-github"></i></a></li>
-                                                <li><a href="https://www.linkedin.com/in/sumanth-kolla" target="_blank"><i class="fa fa-2x fa-linkedin-square"></i></a></li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </footer>
-
-    <!--
-    ==============
-    * JS Files *
-    ==============
-    -->
-
-    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
-
-    <!-- jQuery -->
-    <script src="assets/plugins/js/jquery.min.js"></script>
-    <!-- popper -->
-    <script src="assets/plugins/js/popper.min.js"></script>
-    <!-- bootstrap -->
-    <script src="assets/plugins/js/bootstrap.min.js"></script>
-    <!-- owl carousel -->
-    <script src="assets/plugins/js/owl.carousel.js"></script>
-    <!-- validator -->
-    <script src="assets/plugins/js/validator.min.js"></script>
-    <!-- wow -->
-    <script src="assets/plugins/js/wow.min.js"></script>
-    <!-- mixin js-->
-    <script src="assets/plugins/js/jquery.mixitup.min.js"></script>
-    <!-- circle progress-->
-    <script src="assets/plugins/js/circle-progress.js"></script>
-    <!-- jquery nav -->
-    <script src="assets/plugins/js/jquery.nav.js"></script>
-    <!-- Fancybox js-->
-    <script src="assets/plugins/js/jquery.fancybox.min.js"></script>
-    <!-- Map api -->
-    <script src="http://maps.googleapis.com/maps/api/js?v=3.exp&amp;key=AIzaSyCRP2E3BhaVKYs7BvNytBNumU0MBmjhhxc"></script>
-    <!-- isotope js-->
-    <script src="assets/plugins/js/isotope.pkgd.js"></script>
-    <script src="assets/plugins/js/packery-mode.pkgd.js"></script>
-    <!-- Custom Scripts-->
-    <script src="https://smtpjs.com/v3/smtp.js"></script>
-    <script src="assets/js/map-init.js"></script>
-    <script src="assets/js/custom-scripts.js"></script>
+  <script src="script.js"></script>
 </body>
-
 </html>
