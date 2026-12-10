@@ -185,3 +185,5 @@ h2 span { font: 500 16px var(--mono); color: var(--accent); }
   html { scroll-behavior: auto; }
   .btn, .card { transition: none; }
 }
+.edu-head { display: flex; justify-content: space-between; align-items: baseline; gap: 6px 16px; flex-wrap: wrap; }
+.edu-head .when { margin: 0; white-space: nowrap; }
